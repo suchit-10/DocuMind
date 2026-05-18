@@ -1,4 +1,11 @@
 # DocuMind AI
+<img width="1365" height="622" alt="Screenshot 2026-05-18 110935" src="https://github.com/user-attachments/assets/a6e5b6a4-ffba-420d-8199-1acb887bb1d6" />
+
+
+
+
+<img width="1351" height="605" alt="Screenshot 2026-05-18 112713" src="https://github.com/user-attachments/assets/bd7c4635-8f9e-4167-9a25-ba00c98827db" />
+
 
 DocuMind AI is an AI-powered document assistant that lets users upload documents and ask questions about their contents. It extracts text from uploaded files, converts the text into searchable chunks, stores embeddings in ChromaDB, retrieves the most relevant chunks for each question, and uses a Groq-hosted LLM to generate answers.
 
