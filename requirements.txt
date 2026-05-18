@@ -1,5 +1,7 @@
 streamlit
 pdfplumber
+python-docx
+openpyxl
 sentence-transformers
 chromadb
 groq
